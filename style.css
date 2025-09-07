@@ -1,0 +1,70 @@
+*{
+margin: 0;
+padding: 0;
+
+}
+
+body{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    background-color: rgb(22, 68, 45);
+}
+
+.card{
+
+display: flex;
+flex-direction:column ;
+justify-content: center;
+align-items: center;
+border-radius: 20px;
+padding: 10px;
+background-color: aliceblue;
+box-shadow: inset;
+}
+
+
+
+.profiles{
+    width: 100px;
+    height: 100px;
+    border-radius: 100px;
+    border: 2px solid brown;
+}
+
+.name{
+    font-size: 25px;
+margin-bottom: 10px;
+margin-top: 10px;
+}
+
+.profession{
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+.email{
+    margin-bottom: 20px;
+}
+
+.btn{
+
+    font-size:20px ;
+    margin: 0 7px;
+    padding: 7px;
+    border-radius: 7px;
+    border: none;
+    background-color: rgb(255, 0, 0);
+    color: aliceblue;
+   
+    
+}
+.btn:hover{
+    background-color: rgb(49, 7, 7);
+}
+
+
+
+
